@@ -1,0 +1,21 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+aicup/
+.venv/
+env/
+venv/
+
+# Local datasets and outputs
+dataset/
+acct_transaction_cleaned.csv
+result.csv
+
+# CatBoost artifacts
+catboost_info/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
